@@ -2,122 +2,387 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Menna Mohamed — CV</title>
+    <title>Menna Mohamed — Frontend Developer | React.js &amp; Next.js</title>
     <style>
-      @page { size: A4; margin: 18mm; }
-      * { box-sizing: border-box; }
+      @page {
+        size: A4;
+        margin: 12mm 14mm 12mm 14mm;
+      }
+
+      * {
+        box-sizing: border-box;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      html,
       body {
         margin: 0;
-        font-family: "Segoe UI", Arial, sans-serif;
-        color: #111827;
-        background: #fff;
+        padding: 0;
+        background: #ffffff;
+        color: #24303a;
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 11pt;
+        line-height: 1.38;
+      }
+
+      a {
+        color: #14304f;
+        text-decoration: none;
+      }
+
+      header {
+        padding-bottom: 9px;
+        border-bottom: 2.5px solid #14304f;
+      }
+
+      h1 {
+        margin: 0;
+        color: #14304f;
+        font-size: 24pt;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        line-height: 1;
+      }
+
+      .role {
+        margin: 5px 0 0;
+        color: #1d4e79;
+        font-size: 12pt;
+        font-weight: 700;
+      }
+
+      .contact {
+        margin: 8px 0 0;
+        color: #3e4c59;
+        font-size: 10.5pt;
+      }
+
+      .contact a {
+        color: #14304f;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      .links {
+        margin: 3px 0 0;
+        color: #14304f;
+        font-size: 10.5pt;
+        font-weight: 700;
+      }
+
+      .links a {
+        color: #14304f;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      .dot {
+        color: #9aa3ad;
+        padding: 0 6px;
+        font-weight: 400;
+      }
+
+      h2 {
+        margin: 14px 0 7px;
+        padding-bottom: 3px;
+        border-bottom: 1.5px solid #14304f;
+        color: #14304f;
+        font-size: 11pt;
+        font-weight: 700;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+        line-height: 1.2;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .summary {
+        color: #2c3842;
+      }
+
+      .skills {
+        margin-top: 2px;
+      }
+
+      .skill {
+        display: grid;
+        grid-template-columns: 186px 1fr;
+        column-gap: 12px;
+        margin: 0 0 4px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .skill .k {
+        color: #14304f;
+        font-weight: 700;
+      }
+
+      .skill .v {
+        color: #2c3842;
+      }
+
+      .project {
+        margin: 0 0 9px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #e6eaee;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .project:last-of-type {
+        border-bottom: 0;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .project-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+
+      .project h3 {
+        margin: 0;
+        color: #17212b;
+        font-size: 11.5pt;
+        font-weight: 700;
+        line-height: 1.25;
+      }
+
+      .live {
+        flex: none;
+        color: #14304f;
+        font-size: 10.5pt;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+        white-space: nowrap;
+      }
+
+      ul {
+        margin: 4px 0 3px;
+        padding-left: 16px;
+      }
+
+      li {
+        margin: 0 0 2px;
+        color: #2c3842;
+      }
+
+      li strong {
+        color: #14304f;
+      }
+
+      .tech {
+        margin: 3px 0 0;
+        color: #3e4c59;
+        font-size: 10.5pt;
+      }
+
+      .tech strong {
+        color: #14304f;
+      }
+
+      .creds {
+        margin: 6px 0 5px;
+        padding: 7px 10px 8px;
+        background: #f4f6f8;
+        border-left: 3px solid #14304f;
+      }
+
+      .creds-title {
+        margin: 0 0 4px;
+        color: #14304f;
+        font-size: 10.5pt;
+        font-weight: 700;
+      }
+
+      .cred {
+        display: grid;
+        grid-template-columns: 62px 148px 1fr;
+        column-gap: 10px;
+        color: #2c3842;
+        font-size: 10.5pt;
         line-height: 1.45;
       }
-      h1 { margin: 0; font-size: 28px; letter-spacing: -0.03em; }
-      h2 {
-        margin: 22px 0 8px;
-        font-size: 13px;
-        letter-spacing: 0.18em;
-        text-transform: uppercase;
-        color: #6d28d9;
-        border-bottom: 1px solid #e5e7eb;
-        padding-bottom: 4px;
+
+      .cred strong {
+        color: #14304f;
       }
-      h3 { margin: 0; font-size: 15px; }
-      p, li { font-size: 12.5px; color: #374151; }
-      .role { color: #6d28d9; font-weight: 600; margin-top: 4px; }
-      .meta { color: #6b7280; font-size: 12px; margin-top: 8px; }
-      .meta a { color: #4f46e5; text-decoration: none; }
-      .row { display: flex; justify-content: space-between; gap: 16px; }
-      .muted { color: #6b7280; font-size: 12px; }
-      ul { margin: 6px 0 0; padding-left: 18px; }
-      .skills { margin: 0; padding: 0; list-style: none; }
-      .skills li { display: inline-block; margin: 0 8px 8px 0; padding: 4px 10px; border: 1px solid #ddd6fe; border-radius: 999px; font-size: 11.5px; color: #5b21b6; }
+
+      .edu-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+
+      .degree {
+        margin: 0;
+        color: #17212b;
+        font-size: 11.5pt;
+        font-weight: 700;
+      }
+
+      .year {
+        flex: none;
+        color: #14304f;
+        font-size: 11pt;
+        font-weight: 700;
+      }
+
+      .meta {
+        margin: 2px 0 0;
+        color: #3e4c59;
+      }
+
+      .block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .training {
+        margin: 2px 0 0;
+      }
+
+      .training li {
+        margin-bottom: 3px;
+      }
+
+      .langs strong {
+        color: #14304f;
+      }
     </style>
   </head>
   <body>
-    <h1>Menna Mohamed</h1>
-    <p class="role">Front-End Developer · React.js</p>
-    <p class="meta">
-      Cairo, Egypt ·
-      <a href="mailto:menna123@gmail.com">menna123@gmail.com</a> ·
-      <a href="https://github.com/mennamohamed111675">GitHub</a> ·
-      <a href="https://www.linkedin.com/in/menna-mohamed-765056382">LinkedIn</a>
+    <header>
+      <h1>Menna Mohamed</h1>
+      <p class="role">Frontend Developer | React.js &amp; Next.js</p>
+      <p class="contact">
+        Helwan, Cairo, Egypt
+        <span class="dot">·</span>
+        <a href="tel:+201158839752">01158839752</a>
+        <span class="dot">·</span>
+        <a href="mailto:mennamohamed111675@gmail.com">mennamohamed111675@gmail.com</a>
+      </p>
+      <p class="links">
+        <a href="https://portfolio-lake-delta-lwer40nez6.vercel.app">Portfolio</a>
+        <span class="dot">·</span>
+        <a href="https://linkedin.com/in/menna-mohamed-765056382">LinkedIn</a>
+        <span class="dot">·</span>
+        <a href="https://github.com/mennamohamed111675">GitHub</a>
+      </p>
+    </header>
+
+    <h2>Professional Summary</h2>
+    <p class="summary">
+      Computer Science graduate specializing in front-end development with React.js and Next.js.
+      Experienced in building responsive, user-friendly web applications and interactive interfaces
+      with modern frontend technologies. Hands-on experience with REST API integration, state
+      management, authentication, and real-world projects, including client-based websites and
+      full-featured web applications. Strong problem-solving, communication, and teamwork skills,
+      with a continuous drive to learn and improve.
     </p>
 
-    <h2>Summary</h2>
-    <p>
-      Front-End Developer specializing in React, Tailwind CSS, and modern UI engineering.
-      I build responsive, accessible web applications with clean component architecture
-      and a strong focus on visual craft.
-    </p>
-
-    <h2>Experience &amp; Education</h2>
-    <div class="row">
-      <h3>Frontend Developer Intern — Codveda Technologies</h3>
-      <span class="muted">2026</span>
+    <h2>Education</h2>
+    <div class="block">
+      <div class="edu-top">
+        <p class="degree">Bachelor of Computer Science and Artificial Intelligence</p>
+        <p class="year">2026</p>
+      </div>
+      <p class="meta">Helwan University, Cairo, Egypt <span class="dot">·</span> Grade: Very Good</p>
     </div>
-    <p>Built responsive React interfaces and practiced production frontend workflows.</p>
 
-    <div class="row">
-      <h3>Frontend Development Diploma — Route Academy</h3>
-      <span class="muted">2025</span>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="skill"><span class="k">Frontend Development</span><span class="v">HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Tailwind CSS, Responsive&nbsp;Web&nbsp;Design</span></div>
+      <div class="skill"><span class="k">State Management &amp; Routing</span><span class="v">React Context API, React Router</span></div>
+      <div class="skill"><span class="k">API &amp; Integration</span><span class="v">REST APIs, API Integration</span></div>
+      <div class="skill"><span class="k">Tools</span><span class="v">Git, GitHub, Microsoft Word, Microsoft Excel, Microsoft PowerPoint</span></div>
+      <div class="skill"><span class="k">Soft Skills</span><span class="v">Problem-Solving, Critical Thinking, Communication, Team Collaboration, Adaptability</span></div>
     </div>
-    <p>React, Next.js, APIs, routing, state management, and responsive design.</p>
 
-    <div class="row">
-      <h3>B.Sc. Computers &amp; Artificial Intelligence — Helwan University</h3>
-      <span class="muted">2022 — 2026</span>
-    </div>
-    <p>Graduation project Smart School received an A grade.</p>
+    <h2>Projects</h2>
 
-    <h2>Selected work</h2>
-    <div class="row">
-      <h3>Smart School</h3>
-      <span class="muted">2026</span>
-    </div>
-    <p>
-      Full-stack school platform with role-based dashboards, face-recognition attendance,
-      online exams, and analytics. React + Django + FastAPI.
-    </p>
-    <ul>
-      <li>Live: https://smart-school-frontend-wine.vercel.app</li>
-      <li>Demo: admin/admin123 · teacher1/teacher123 · student1/student123 · parent1/parent123</li>
-      <li>Code: https://github.com/mennamohamed111675/smart-school-frontend</li>
+    <article class="project">
+      <div class="project-top">
+        <h3>Tilal Almustaqbal — Real Estate Website, Dubai</h3>
+        <a class="live" href="https://tilalalmustaqbal.com/en">Live Demo</a>
+      </div>
+      <ul>
+        <li>Co-developed a complete real-world real estate website for a client, working closely with a development partner throughout the project.</li>
+        <li>Built responsive and interactive user interfaces using <strong>Next.js</strong>, <strong>TypeScript</strong>, and <strong>Tailwind CSS</strong>.</li>
+        <li>Implemented website animations and interactive elements to enhance the user experience.</li>
+        <li>Collaborated on backend integration, database connectivity, authentication, and other project functionality.</li>
+        <li>Delivered a production-ready website based on the client’s requirements.</li>
+      </ul>
+      <p class="tech"><strong>Technologies:</strong> Next.js, TypeScript, Tailwind CSS, Framer Motion, Prisma, MySQL, NextAuth, Resend, Zod</p>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>FreshCart Pro — E-commerce Web Application</h3>
+        <a class="live" href="https://ecommerce-project-ten-teal.vercel.app/">Live Demo</a>
+      </div>
+      <ul>
+        <li>Developed a responsive e-commerce application with product browsing, filtering, and dynamic product details.</li>
+        <li>Implemented shopping cart management, wishlist functionality, and user authentication.</li>
+        <li>Used protected routes, <strong>Context API</strong>, and <strong>REST API</strong> integration to manage application data and user interactions.</li>
+        <li>Focused on reusable components, responsive design, and user experience.</li>
+      </ul>
+      <p class="tech"><strong>Technologies:</strong> React.js, Vite, JavaScript, React Router, Context API, REST APIs, CSS, Local Storage</p>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>Smart School Management System — Graduation Project</h3>
+        <a class="live" href="https://smart-school-frontend-wine.vercel.app/">Live Demo</a>
+      </div>
+      <div class="creds">
+        <p class="creds-title">Demo login — use the username in the login field</p>
+        <p class="cred"><strong>Admin</strong><span>admin / admin123</span><span>admin@school.com</span></p>
+        <p class="cred"><strong>Teacher</strong><span>teacher1 / teacher123</span><span>teacher1@school.com</span></p>
+        <p class="cred"><strong>Student</strong><span>student1 / student123</span><span>student1@school.com</span></p>
+        <p class="cred"><strong>Parent</strong><span>parent1 / parent123</span><span>parent1@school.com</span></p>
+      </div>
+      <ul>
+        <li>Developed frontend interfaces for a school management platform with separate dashboards for administrators, teachers, students, and parents.</li>
+        <li>Built responsive and interactive components to support different user roles and workflows.</li>
+        <li>Integrated <strong>REST APIs</strong> and implemented authentication, multilingual support, and real-time notifications.</li>
+        <li>Collaborated with a team to develop a complete school management solution.</li>
+      </ul>
+      <p class="tech"><strong>Technologies:</strong> React.js, JavaScript, CSS, REST APIs</p>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>Cairo Bags — Client-Based E-commerce Website</h3>
+        <a class="live" href="https://cairo-bags.vercel.app/">Live Demo</a>
+      </div>
+      <ul>
+        <li>Developed a complete frontend for a client-based e-commerce website using <strong>React.js</strong>.</li>
+        <li>Built responsive and interactive user interfaces to provide a smooth shopping experience.</li>
+        <li>Focused on reusable components, clean code structure, and responsive design.</li>
+        <li>Prepared the frontend for future backend integration.</li>
+      </ul>
+      <p class="tech"><strong>Technologies:</strong> React.js, JavaScript, HTML5, CSS3</p>
+    </article>
+
+    <h2>Training &amp; Courses</h2>
+    <ul class="training">
+      <li><strong>Front-End Development – React.js</strong> · Route Academy</li>
+      <li><strong>Front-End Development Summer Training</strong> · Information Technology Institute (ITI)</li>
     </ul>
 
-    <div class="row">
-      <h3>Tilal Almustaqbal</h3>
-      <span class="muted">2026</span>
-    </div>
-    <p>
-      Full-stack client project — bilingual EN/AR website for a Dubai real-estate agency.
-      Built end-to-end: UI, backend, services, reviews, and a live inquiry flow. Shipped to production.
-    </p>
-    <ul>
-      <li>Live: https://tilalalmustaqbal.com/en</li>
-    </ul>
-
-    <div class="row">
-      <h3>FreshCart</h3>
-      <span class="muted">2025</span>
-    </div>
-    <p>
-      Dark storefront on the Route e-commerce API — search and filters, JWT auth,
-      protected cart and wishlist, and a full checkout flow.
-    </p>
-
-    <div class="row">
-      <h3>Egypt Trip &amp; Ride</h3>
-      <span class="muted">2025</span>
-    </div>
-    <p>Tour booking interface with destination discovery and a cinematic travel UI.</p>
-
-    <h2>Skills</h2>
-    <ul class="skills">
-      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li>
-      <li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>Bootstrap</li>
-      <li>Redux</li><li>Git</li><li>GitHub</li><li>Vite</li><li>Figma</li><li>REST APIs</li>
-    </ul>
+    <h2>Languages</h2>
+    <p class="langs"><strong>Arabic</strong> — Native <span class="dot">·</span> <strong>English</strong> — B1</p>
   </body>
 </html>

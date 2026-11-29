@@ -15,22 +15,22 @@ function Hero() {
   return (
     <section id="home" className="relative flex min-h-screen w-full flex-col justify-center overflow-x-clip pt-28 pb-16">
       <Container>
-        <div className="grid items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
-          <motion.div variants={stagger} initial="hidden" animate="show" className="text-center lg:text-left">
-            <motion.p variants={fadeUp} className="text-sm uppercase tracking-[0.34em] text-gold">
+        <div className="grid w-full min-w-0 items-center gap-12 sm:gap-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-10">
+          <motion.div variants={stagger} initial="hidden" animate="show" className="min-w-0 text-center lg:text-left">
+            <motion.p variants={fadeUp} className="text-sm uppercase tracking-[0.22em] text-gold sm:tracking-[0.34em]">
               {siteConfig.location}
             </motion.p>
 
             <motion.h1
               variants={fadeUp}
-              className="font-display mt-4 text-5xl font-extrabold leading-[1.02] sm:text-6xl lg:text-[4.75rem]"
+              className="font-display mx-auto mt-4 max-w-full text-[clamp(2rem,10vw,3.75rem)] font-extrabold leading-[0.98] lg:mx-0 lg:text-[clamp(2.75rem,4.4vw,3.5rem)]"
             >
               {siteConfig.name.split(" ")[0]}
               <br />
               <span className="gradient-text">{siteConfig.name.split(" ")[1]}</span>
             </motion.h1>
 
-            <motion.div variants={fadeUp} className="mt-6 h-10 text-xl font-medium text-gold sm:text-2xl">
+            <motion.div variants={fadeUp} className="mt-6 h-10 max-w-full text-lg font-medium text-gold sm:text-2xl">
               <TypeAnimation sequence={typeSequence} speed={46} repeat={Infinity} />
             </motion.div>
 
@@ -77,7 +77,7 @@ function Hero() {
             initial={{ opacity: 0, scale: 0.92, y: 24 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            className="relative mx-auto w-full max-w-[420px]"
+            className="relative mx-auto w-full min-w-0 max-w-[420px]"
           >
             <div className="absolute inset-6 rounded-[2.2rem] bg-rose/25 blur-3xl" />
 
@@ -91,11 +91,11 @@ function Hero() {
                     className="h-full w-full origin-[50%_50%] scale-[2.05] object-cover object-[72%_8%]"
                   />
                 </div>
-                <div className="absolute inset-x-3 bottom-3 flex justify-center gap-2">
+                <div className="absolute inset-x-2 bottom-2 flex flex-wrap justify-center gap-1.5 sm:inset-x-3 sm:bottom-3 sm:gap-2">
                   {chips.map((chip) => (
                     <span
                       key={chip}
-                      className="rounded-full border border-white/20 bg-black/70 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-md"
+                      className="rounded-full border border-white/20 bg-black/70 px-2.5 py-1 text-[10px] font-medium text-white backdrop-blur-md sm:px-3 sm:text-[11px]"
                     >
                       {chip}
                     </span>
