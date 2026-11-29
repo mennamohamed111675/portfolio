@@ -9,7 +9,7 @@ import {
 } from "framer-motion";
 import { FaArrowDown } from "react-icons/fa";
 import siteConfig from "../data/site";
-import profileImg from "../assets/images/WhatsApp Image.jpeg";
+import profileImg from "../assets/images/profile.jpg";
 import Container from "./Container";
 import SocialLinks from "./SocialLinks";
 import CountUp from "./CountUp";
@@ -91,12 +91,12 @@ function ProfileCard({ ready }) {
               <motion.img
                 src={profileImg}
                 alt={`${siteConfig.name}, Frontend Developer`}
-                className="h-full w-full origin-[50%_50%] object-cover object-[72%_8%] will-change-transform"
+                className="h-full w-full origin-[50%_28%] object-cover object-[50%_18%] will-change-transform"
                 initial={false}
                 animate={
                   reduceMotion || !ready
-                    ? { scale: 2.05 }
-                    : { scale: [2.05, 2.12, 2.05] }
+                    ? { scale: 1.18 }
+                    : { scale: [1.18, 1.24, 1.18] }
                 }
                 transition={
                   reduceMotion || !ready
