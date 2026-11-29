@@ -6,7 +6,7 @@
     <style>
       @page {
         size: A4;
-        margin: 12mm 14mm 12mm 14mm;
+        margin: 10mm 12mm 10mm 12mm;
       }
 
       * {
@@ -23,7 +23,7 @@
         color: #24303a;
         font-family: Calibri, "Segoe UI", Arial, sans-serif;
         font-size: 11pt;
-        line-height: 1.38;
+        line-height: 1.45;
       }
 
       a {
@@ -32,7 +32,7 @@
       }
 
       header {
-        padding-bottom: 9px;
+        padding-bottom: 12px;
         border-bottom: 2.5px solid #14304f;
       }
 
@@ -46,14 +46,14 @@
       }
 
       .role {
-        margin: 5px 0 0;
+        margin: 7px 0 0;
         color: #1d4e79;
         font-size: 12pt;
         font-weight: 700;
       }
 
       .contact {
-        margin: 8px 0 0;
+        margin: 9px 0 0;
         color: #3e4c59;
         font-size: 10.5pt;
       }
@@ -65,7 +65,7 @@
       }
 
       .links {
-        margin: 3px 0 0;
+        margin: 4px 0 0;
         color: #14304f;
         font-size: 10.5pt;
         font-weight: 700;
@@ -85,7 +85,7 @@
       }
 
       h2 {
-        margin: 14px 0 7px;
+        margin: 17px 0 9px;
         padding-bottom: 3px;
         border-bottom: 1.5px solid #14304f;
         color: #14304f;
@@ -104,17 +104,18 @@
 
       .summary {
         color: #2c3842;
+        line-height: 1.45;
       }
 
       .skills {
-        margin-top: 2px;
+        margin-top: 3px;
       }
 
       .skill {
-        display: grid;
-        grid-template-columns: 186px 1fr;
-        column-gap: 12px;
-        margin: 0 0 4px;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        margin: 0 0 11px;
         break-inside: avoid;
         page-break-inside: avoid;
       }
@@ -126,20 +127,35 @@
 
       .skill .v {
         color: #2c3842;
+        line-height: 1.45;
+      }
+
+      .soft-skills {
+        margin: 0;
+        color: #2c3842;
+        line-height: 1.5;
       }
 
       .project {
-        margin: 0 0 9px;
-        padding-bottom: 8px;
+        margin: 0 0 15px;
+        padding-bottom: 13px;
         border-bottom: 1px solid #e6eaee;
         break-inside: avoid;
         page-break-inside: avoid;
       }
 
+      .project.page2 {
+        break-before: page;
+        page-break-before: always;
+        margin-top: 0;
+        margin-bottom: 18px;
+        padding-bottom: 15px;
+      }
+
       .project:last-of-type {
         border-bottom: 0;
-        margin-bottom: 0;
-        padding-bottom: 0;
+        margin-bottom: 2px;
+        padding-bottom: 4px;
       }
 
       .project-top {
@@ -165,15 +181,16 @@
         text-decoration: underline;
         text-underline-offset: 2px;
         white-space: nowrap;
+        padding: 2px 0 2px 8px;
       }
 
       ul {
-        margin: 4px 0 3px;
+        margin: 6px 0 4px;
         padding-left: 16px;
       }
 
       li {
-        margin: 0 0 2px;
+        margin: 0 0 4px;
         color: #2c3842;
       }
 
@@ -182,7 +199,7 @@
       }
 
       .tech {
-        margin: 3px 0 0;
+        margin: 4px 0 0;
         color: #3e4c59;
         font-size: 10.5pt;
       }
@@ -192,14 +209,14 @@
       }
 
       .creds {
-        margin: 6px 0 5px;
-        padding: 7px 10px 8px;
+        margin: 11px 0 0;
+        padding: 11px 12px 12px;
         background: #f4f6f8;
         border-left: 3px solid #14304f;
       }
 
       .creds-title {
-        margin: 0 0 4px;
+        margin: 0 0 6px;
         color: #14304f;
         font-size: 10.5pt;
         font-weight: 700;
@@ -211,7 +228,7 @@
         column-gap: 10px;
         color: #2c3842;
         font-size: 10.5pt;
-        line-height: 1.45;
+        line-height: 1.62;
       }
 
       .cred strong {
@@ -240,7 +257,7 @@
       }
 
       .meta {
-        margin: 2px 0 0;
+        margin: 3px 0 0;
         color: #3e4c59;
       }
 
@@ -250,11 +267,16 @@
       }
 
       .training {
-        margin: 2px 0 0;
+        margin: 5px 0 0;
       }
 
       .training li {
-        margin-bottom: 3px;
+        margin-bottom: 7px;
+      }
+
+      .langs {
+        margin-top: 4px;
+        line-height: 1.7;
       }
 
       .langs strong {
@@ -269,27 +291,26 @@
       <p class="contact">
         Helwan, Cairo, Egypt
         <span class="dot">·</span>
-        <a href="tel:+201158839752">01158839752</a>
+        <a href="tel:+201158839752" target="_blank" rel="noopener">01158839752</a>
         <span class="dot">·</span>
-        <a href="mailto:mennamohamed111675@gmail.com">mennamohamed111675@gmail.com</a>
+        <a href="mailto:mennamohamed111675@gmail.com" target="_blank" rel="noopener">mennamohamed111675@gmail.com</a>
       </p>
       <p class="links">
-        <a href="https://portfolio-lake-delta-lwer40nez6.vercel.app">Portfolio</a>
+        <a href="https://portfolio-lake-delta-lwer40nez6.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
         <span class="dot">·</span>
-        <a href="https://linkedin.com/in/menna-mohamed-765056382">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/menna-mohamed-765056382" target="_blank" rel="noopener">LinkedIn</a>
         <span class="dot">·</span>
-        <a href="https://github.com/mennamohamed111675">GitHub</a>
+        <a href="https://github.com/mennamohamed111675" target="_blank" rel="noopener">GitHub</a>
       </p>
     </header>
 
     <h2>Professional Summary</h2>
     <p class="summary">
-      Computer Science graduate specializing in front-end development with React.js and Next.js.
-      Experienced in building responsive, user-friendly web applications and interactive interfaces
-      with modern frontend technologies. Hands-on experience with REST API integration, state
-      management, authentication, and real-world projects, including client-based websites and
-      full-featured web applications. Strong problem-solving, communication, and teamwork skills,
-      with a continuous drive to learn and improve.
+      Computer Science graduate specializing in Frontend Development with React.js, Next.js, and JavaScript.
+      Builds responsive, interactive user interfaces for academic and real-world frontend projects,
+      with practical experience integrating REST APIs and structuring reusable UI components.
+      Strong problem-solving, teamwork, and communication skills, with a steady focus on writing clean,
+      maintainable frontend code.
     </p>
 
     <h2>Education</h2>
@@ -298,24 +319,38 @@
         <p class="degree">Bachelor of Computer Science and Artificial Intelligence</p>
         <p class="year">2026</p>
       </div>
-      <p class="meta">Helwan University, Cairo, Egypt <span class="dot">·</span> Grade: Very Good</p>
+      <p class="meta">Helwan University, Cairo, Egypt <span class="dot">·</span> Grade: Very Good High</p>
     </div>
 
     <h2>Technical Skills</h2>
     <div class="skills">
-      <div class="skill"><span class="k">Frontend Development</span><span class="v">HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Tailwind CSS, Responsive&nbsp;Web&nbsp;Design</span></div>
-      <div class="skill"><span class="k">State Management &amp; Routing</span><span class="v">React Context API, React Router</span></div>
-      <div class="skill"><span class="k">API &amp; Integration</span><span class="v">REST APIs, API Integration</span></div>
-      <div class="skill"><span class="k">Tools</span><span class="v">Git, GitHub, Microsoft Word, Microsoft Excel, Microsoft PowerPoint</span></div>
-      <div class="skill"><span class="k">Soft Skills</span><span class="v">Problem-Solving, Critical Thinking, Communication, Team Collaboration, Adaptability</span></div>
+      <div class="skill">
+        <span class="k">Frontend Development</span>
+        <span class="v">HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js,<br />Next.js, Tailwind CSS, Vite, Responsive Web Design</span>
+      </div>
+      <div class="skill">
+        <span class="k">State Management &amp; Routing</span>
+        <span class="v">React Context API, React Router</span>
+      </div>
+      <div class="skill">
+        <span class="k">API Integration</span>
+        <span class="v">REST API Integration (frontend-side)</span>
+      </div>
+      <div class="skill">
+        <span class="k">Tools</span>
+        <span class="v">Git, GitHub, Microsoft Office (Word, Excel, PowerPoint)</span>
+      </div>
     </div>
+
+    <h2>Soft Skills</h2>
+    <p class="soft-skills">Problem-Solving, Critical Thinking, Communication, Team Collaboration, Adaptability, Fast Learning</p>
 
     <h2>Projects</h2>
 
     <article class="project">
       <div class="project-top">
         <h3>Tilal Almustaqbal — Real Estate Website, Dubai</h3>
-        <a class="live" href="https://tilalalmustaqbal.com/en">Live Demo</a>
+        <a class="live" href="https://tilalalmustaqbal.com/en" target="_blank" rel="noopener">Live Demo</a>
       </div>
       <ul>
         <li>Co-developed a complete real-world real estate website for a client, working closely with a development partner throughout the project.</li>
@@ -327,16 +362,16 @@
       <p class="tech"><strong>Technologies:</strong> Next.js, TypeScript, Tailwind CSS, Framer Motion, Prisma, MySQL, NextAuth, Resend, Zod</p>
     </article>
 
-    <article class="project">
+    <article class="project page2">
       <div class="project-top">
         <h3>FreshCart Pro — E-commerce Web Application</h3>
-        <a class="live" href="https://ecommerce-project-ten-teal.vercel.app/">Live Demo</a>
+        <a class="live" href="https://ecommerce-project-ten-teal.vercel.app/" target="_blank" rel="noopener">Live Demo</a>
       </div>
       <ul>
-        <li>Developed a responsive e-commerce application with product browsing, filtering, and dynamic product details.</li>
-        <li>Implemented shopping cart management, wishlist functionality, and user authentication.</li>
-        <li>Used protected routes, <strong>Context API</strong>, and <strong>REST API</strong> integration to manage application data and user interactions.</li>
-        <li>Focused on reusable components, responsive design, and user experience.</li>
+        <li>Built a responsive e-commerce frontend in <strong>React.js</strong> and <strong>Vite</strong> with product browsing, filtering, and product details pages.</li>
+        <li>Implemented shopping cart and wishlist features, including authentication-related frontend flows and protected routes.</li>
+        <li>Managed application state with the <strong>Context API</strong> and connected the UI to <strong>REST APIs</strong> for product and user data.</li>
+        <li>Designed reusable components and responsive layouts for a consistent shopping experience across devices.</li>
       </ul>
       <p class="tech"><strong>Technologies:</strong> React.js, Vite, JavaScript, React Router, Context API, REST APIs, CSS, Local Storage</p>
     </article>
@@ -344,45 +379,47 @@
     <article class="project">
       <div class="project-top">
         <h3>Smart School Management System — Graduation Project</h3>
-        <a class="live" href="https://smart-school-frontend-wine.vercel.app/">Live Demo</a>
+        <a class="live" href="https://smart-school-frontend-wine.vercel.app/" target="_blank" rel="noopener">Live Demo</a>
       </div>
+      <ul>
+        <li>Developed responsive frontend interfaces for a school management platform with separate dashboards for administrators, teachers, students, and parents.</li>
+        <li>Integrated <strong>REST APIs</strong> from the frontend and implemented authentication-related flows to support role-based access across the system.</li>
+        <li>Added multilingual support and real-time notifications within the frontend to improve usability for different user roles.</li>
+        <li>Collaborated with a team to deliver a complete graduation project covering shared workflows across all four user roles.</li>
+      </ul>
+      <p class="tech"><strong>Technologies:</strong> React.js, JavaScript, CSS, REST APIs</p>
       <div class="creds">
-        <p class="creds-title">Demo login — sign in on the live site with these accounts</p>
+        <p class="creds-title">Demo login — use the username in the login field</p>
         <p class="cred"><strong>Admin</strong><span>admin / admin123</span><span>admin@school.com</span></p>
         <p class="cred"><strong>Teacher</strong><span>teacher1 / teacher123</span><span>teacher1@school.com</span></p>
         <p class="cred"><strong>Student</strong><span>student1 / student123</span><span>student1@school.com</span></p>
         <p class="cred"><strong>Parent</strong><span>parent1 / parent123</span><span>parent1@school.com</span></p>
       </div>
-      <ul>
-        <li>Developed frontend interfaces for a school management platform with separate dashboards for administrators, teachers, students, and parents.</li>
-        <li>Built responsive and interactive components to support different user roles and workflows.</li>
-        <li>Integrated <strong>REST APIs</strong> and implemented authentication, multilingual support, and real-time notifications.</li>
-        <li>Collaborated with a team to develop a complete school management solution.</li>
-      </ul>
-      <p class="tech"><strong>Technologies:</strong> React.js, JavaScript, CSS, REST APIs</p>
     </article>
 
     <article class="project">
       <div class="project-top">
         <h3>Cairo Bags — Client-Based E-commerce Website</h3>
-        <a class="live" href="https://cairo-bags.vercel.app/">Live Demo</a>
+        <a class="live" href="https://cairo-bags.vercel.app/" target="_blank" rel="noopener">Live Demo</a>
       </div>
       <ul>
-        <li>Developed a complete frontend for a client-based e-commerce website using <strong>React.js</strong>.</li>
-        <li>Built responsive and interactive user interfaces to provide a smooth shopping experience.</li>
-        <li>Focused on reusable components, clean code structure, and responsive design.</li>
-        <li>Prepared the frontend for future backend integration.</li>
+        <li>Developed the complete frontend for a client e-commerce website using <strong>React.js</strong>.</li>
+        <li>Built responsive shopping interfaces and reusable UI components with a clean, maintainable code structure.</li>
+        <li>Prepared the frontend for future backend integration; the backend is not currently deployed.</li>
       </ul>
       <p class="tech"><strong>Technologies:</strong> React.js, JavaScript, HTML5, CSS3</p>
     </article>
 
-    <h2>Training &amp; Courses</h2>
-    <ul class="training">
-      <li><strong>Front-End Development – React.js</strong> · Route Academy</li>
-      <li><strong>Front-End Development Summer Training</strong> · Information Technology Institute (ITI)</li>
-    </ul>
+    <div class="block">
+      <h2>Training &amp; Courses</h2>
+      <ul class="training">
+        <li><strong>Frontend Developer Intern</strong> · Codveda Technologies</li>
+        <li><strong>Front-End Development – React.js</strong> · Route Academy</li>
+        <li><strong>Front-End Development Summer Training</strong> · Information Technology Institute (ITI)</li>
+      </ul>
 
-    <h2>Languages</h2>
-    <p class="langs"><strong>Arabic</strong> — Native <span class="dot">·</span> <strong>English</strong> — B1</p>
+      <h2>Languages</h2>
+      <p class="langs"><strong>Arabic</strong> — Native <span class="dot">·</span> <strong>English</strong> — B1</p>
+    </div>
   </body>
 </html>
