@@ -8,7 +8,7 @@ const siteConfig = {
   githubHandle: "mennamohamed111675",
   linkedin: "https://www.linkedin.com/in/menna-mohamed-765056382",
   linkedinHandle: "menna-mohamed",
-  cvUrl: "/cv.pdf",
+  cvUrl: "/cv.pdf?v=20261130",
   tagline:
     "I build fast, polished websites and web apps with React — from a landing page to a full product.",
   typewriterRoles: [

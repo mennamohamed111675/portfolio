@@ -177,7 +177,7 @@ function Hero({ ready }) {
               {siteConfig.cvUrl && (
                 <a
                   href={siteConfig.cvUrl}
-                  download
+                  download="Menna-Mohamed-CV.pdf"
                   className="rounded-full bg-rose px-6 py-3 text-sm font-semibold text-ink shadow-[0_0_28px_rgba(251,113,133,0.4)] transition duration-300 hover:bg-rose/90 sm:px-7"
                 >
                   Download CV
