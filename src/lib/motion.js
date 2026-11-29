@@ -9,6 +9,24 @@ export const fadeUp = {
   },
 };
 
+export const fadeScale = {
+  hidden: { opacity: 0, scale: 0.92 },
+  show: {
+    opacity: 1,
+    scale: 1,
+    transition: { duration: 0.7, ease },
+  },
+};
+
+export const slideIn = {
+  hidden: { opacity: 0, x: -24 },
+  show: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.65, ease },
+  },
+};
+
 export const stagger = {
   hidden: {},
   show: {
@@ -16,4 +34,4 @@ export const stagger = {
   },
 };
 
-export const viewport = { once: true, amount: 0.2 };
+export const viewport = { once: true, amount: 0.18 };

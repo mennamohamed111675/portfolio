@@ -5,7 +5,7 @@ const projects = [
     year: "2026",
     role: "Full-Stack",
     description:
-      "Graduation project — an AI-powered school platform with role-based dashboards, face-recognition attendance, online exams, and real-time reports. Awarded an A grade at Helwan University.",
+      "Graduation project. An AI school platform with role dashboards, face-recognition attendance, online exams, and live reports. Graded A at Helwan University.",
     highlights: [
       "Admin, teacher, student & parent dashboards",
       "Face-recognition attendance",
@@ -29,10 +29,10 @@ const projects = [
     year: "2026",
     role: "Full-Stack · Client",
     description:
-      "A complete client delivery for a Dubai real-estate agency — I built the full product, not just the UI. Bilingual EN/AR, dark/light theme, services, reviews, and a live inquiry flow. Now in production.",
+      "A full client build for a Dubai real-estate agency. Services, reviews, a dark and light theme, and a live inquiry flow. In production.",
     highlights: [
       "End-to-end build — front and back",
-      "English & Arabic + theme toggle",
+      "Dark and light theme",
       "Shipped live for the client",
     ],
     tech: ["Next.js", "React", "Tailwind"],
@@ -47,7 +47,7 @@ const projects = [
     year: "2026",
     role: "Front-End",
     description:
-      "A React storefront on the Route e-commerce API — catalog with search and filters, account auth, cart, wishlist, and a full checkout flow.",
+      "A React store on a real e-commerce API. Search and filters, accounts, cart, wishlist, and checkout.",
     highlights: [
       "Search, category, brand & price filters",
       "Cart, wishlist & checkout",
@@ -65,7 +65,7 @@ const projects = [
     year: "2026",
     role: "Front-End · Client",
     description:
-      "A complete client storefront for a bag house — responsive shopping screens in React, reusable components, and a clean structure prepared for a future backend.",
+      "A client storefront for a bag house. Responsive shopping screens in React, ready for a backend.",
     highlights: [
       "Responsive, interactive shopping UI",
       "Reusable components and clean structure",

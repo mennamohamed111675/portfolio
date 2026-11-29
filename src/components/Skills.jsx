@@ -12,6 +12,7 @@ import {
 import { SiTailwindcss, SiRedux, SiTypescript, SiVite, SiNextdotjs } from "react-icons/si";
 import Container from "./Container";
 import SectionHeading from "./SectionHeading";
+import FloatingArt from "./FloatingArt";
 import { fadeUp, viewport } from "../lib/motion";
 
 const skills = [
@@ -35,11 +36,12 @@ function Skills() {
 
   return (
     <section id="skills" className="relative overflow-hidden py-24 md:py-32">
+      <FloatingArt variant="code" className="top-16 right-[8%] h-12 w-16 text-rose/25" delay={0.4} />
       <Container>
         <SectionHeading
-          eyebrow="Skills"
-          title="Tools I actually ship with"
-          subtitle="A focused frontend stack — not a laundry list. Deep on React, sharp on UI."
+          title="My"
+          accent="stack"
+          subtitle="The tools I actually use to ship — React first, then the rest of the interface."
         />
       </Container>
 
@@ -69,11 +71,16 @@ function Skills() {
               whileInView="show"
               viewport={viewport}
               transition={{ delay: index * 0.04 }}
-              className="group glass rounded-3xl border border-white/10 p-6 text-center transition duration-300 hover:-translate-y-1 hover:border-rose/40"
+              whileHover={{ y: -6, scale: 1.03 }}
+              whileTap={{ scale: 0.98 }}
+              className="group glass rounded-3xl border border-white/10 p-6 text-center transition duration-300 hover:border-rose/40"
             >
-              <skill.icon
-                className={`mx-auto text-4xl transition duration-300 group-hover:scale-110 ${skill.color}`}
-              />
+              <motion.div
+                animate={{ rotate: [0, 6, -6, 0] }}
+                transition={{ duration: 5, repeat: Infinity, delay: index * 0.15, ease: "easeInOut" }}
+              >
+                <skill.icon className={`mx-auto text-4xl ${skill.color}`} />
+              </motion.div>
               <h3 className="mt-4 text-sm font-semibold sm:text-base">{skill.name}</h3>
             </motion.div>
           ))}

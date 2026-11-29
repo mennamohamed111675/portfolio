@@ -1,70 +1,79 @@
 import { motion } from "framer-motion";
-import { FaLaptopCode, FaLayerGroup, FaBolt } from "react-icons/fa";
 import siteConfig from "../data/site";
 import Container from "./Container";
-import SectionHeading from "./SectionHeading";
+import FloatingArt from "./FloatingArt";
 import { fadeUp, viewport } from "../lib/motion";
 
-const stats = [
-  { icon: FaLayerGroup, value: "15+", label: "Projects shipped" },
-  { icon: FaBolt, value: "10+", label: "Technologies" },
-  { icon: FaLaptopCode, value: "2+", label: "Years learning" },
+const groups = [
+  {
+    title: "Front-End",
+    items: ["React", "Next.js", "JavaScript", "TypeScript", "Tailwind", "HTML & CSS"],
+  },
+  {
+    title: "Product",
+    items: ["Responsive layouts", "Motion", "Component structure", "Figma"],
+  },
+  {
+    title: "Tools",
+    items: ["Git & GitHub", "Vite", "REST APIs", "Redux"],
+  },
 ];
 
 function About() {
   return (
-    <section id="about" className="relative py-24 md:py-32">
+    <section id="about" className="relative overflow-hidden py-20 md:py-28">
+      <FloatingArt variant="dots" className="top-16 right-[6%] h-14 w-14 text-rose/30" delay={0.3} />
       <Container>
-        <SectionHeading
-          eyebrow="About"
-          title="The person behind the pixels"
-          subtitle="A Front-End developer from Cairo who treats UI like a craft — not a template."
-        />
-
-        <motion.div
+        <motion.h2
           variants={fadeUp}
           initial="hidden"
           whileInView="show"
           viewport={viewport}
-          className="glow-border glass mx-auto mt-16 max-w-4xl rounded-[2rem] border border-white/10 p-8 md:p-12"
+          className="font-display max-w-4xl text-[clamp(1.75rem,3.6vw,2.75rem)] font-bold leading-snug tracking-tight text-balance"
         >
-          <p className="text-sm uppercase tracking-[0.28em] text-gold">
-            {siteConfig.role} · {siteConfig.location}
-          </p>
-          <h3 className="font-display mt-4 text-2xl font-bold md:text-4xl">
-            {siteConfig.about.title}
-          </h3>
-          <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400 md:text-lg">
-            {siteConfig.about.description}
-          </p>
+          Front-end developer,{" "}
+          <span className="gradient-text">React developer</span>
+          <span className="text-rose"> /</span>
+        </motion.h2>
 
-          <ul className="mt-10 grid gap-4 md:grid-cols-3">
-            {siteConfig.about.points.map((point) => (
-              <li
-                key={point}
-                className="rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-7 text-zinc-300"
-              >
-                <span className="mb-3 block h-1.5 w-1.5 rounded-full bg-rose" />
-                {point}
-              </li>
+        <motion.p
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="show"
+          viewport={viewport}
+          className="mt-8 max-w-3xl text-lg leading-8 text-zinc-300"
+        >
+          {siteConfig.about.lead}
+        </motion.p>
+
+        <div className="mt-14 grid gap-8 border-t border-white/10 pt-10 lg:grid-cols-[180px_1fr]">
+          <p className="text-xs uppercase tracking-[0.28em] text-zinc-500">( About me )</p>
+          <div className="max-w-3xl space-y-6 text-base leading-8 text-zinc-400">
+            {siteConfig.about.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
             ))}
-          </ul>
-        </motion.div>
+          </div>
+        </div>
 
-        <div className="mx-auto mt-6 grid max-w-4xl gap-4 sm:grid-cols-3">
-          {stats.map((stat, index) => (
+        <div className="mt-16 grid gap-6 md:grid-cols-3">
+          {groups.map((group, index) => (
             <motion.div
-              key={stat.label}
+              key={group.title}
               variants={fadeUp}
               initial="hidden"
               whileInView="show"
               viewport={viewport}
-              transition={{ delay: index * 0.08 }}
-              className="glass rounded-3xl border border-white/10 p-6 text-center"
+              transition={{ delay: index * 0.06 }}
+              className="border-t border-white/10 pt-6"
             >
-              <stat.icon className="mx-auto text-xl text-rose" />
-              <p className="font-display mt-3 text-3xl font-extrabold">{stat.value}</p>
-              <p className="mt-1 text-sm text-zinc-400">{stat.label}</p>
+              <h3 className="text-sm font-semibold tracking-[0.18em] text-rose uppercase">
+                {group.title}
+              </h3>
+              <ul className="mt-4 space-y-2 text-zinc-300">
+                {group.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
             </motion.div>
           ))}
         </div>

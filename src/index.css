@@ -3,6 +3,7 @@
 @theme {
   --font-display: "Syne", sans-serif;
   --font-sans: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --color-ink: #0a0908;
   --color-ink-2: #14110f;
   --color-rose: #fb7185;
@@ -54,6 +55,10 @@ a:focus-visible {
 
 .font-display {
   font-family: "Syne", sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
 }
 
 .bg-grid {
@@ -153,6 +158,16 @@ a:focus-visible {
   animation: spin-slow 18s linear infinite;
 }
 
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.caret-blink {
+  animation: caret-blink 1s steps(1) infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -160,7 +175,8 @@ a:focus-visible {
 
   .marquee-track,
   .float,
-  .spin-slow {
+  .spin-slow,
+  .caret-blink {
     animation: none;
   }
 }

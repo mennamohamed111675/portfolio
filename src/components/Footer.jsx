@@ -5,16 +5,15 @@ import SocialLinks from "./SocialLinks";
 
 function Footer() {
   return (
-    <footer className="relative border-t border-white/10 py-10">
+    <footer className="relative border-t border-white/10 py-12">
       <Container>
-        <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
-          <div className="text-center md:text-left">
-            <p className="font-display text-lg font-bold">
-              {siteConfig.shortName}
-              <span className="text-rose">.</span>
+        <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
+          <div>
+            <p className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
+              Let&apos;s build together.
             </p>
-            <p className="mt-1 text-sm text-zinc-500">
-              © {new Date().getFullYear()} {siteConfig.name}. Designed with intent.
+            <p className="mt-3 text-sm text-zinc-500">
+              © {new Date().getFullYear()} {siteConfig.name}
             </p>
           </div>
 
