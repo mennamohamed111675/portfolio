@@ -1,10 +1,11 @@
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaWhatsapp } from "react-icons/fa";
 import siteConfig from "../data/site";
 
 function SocialLinks({ className = "", variant = "row" }) {
   const links = [
     { href: siteConfig.github, label: "GitHub", icon: FaGithub },
     { href: siteConfig.linkedin, label: "LinkedIn", icon: FaLinkedin },
+    { href: siteConfig.whatsapp, label: "WhatsApp", icon: FaWhatsapp },
     { href: `mailto:${siteConfig.email}`, label: "Email", icon: FaEnvelope },
   ];
 

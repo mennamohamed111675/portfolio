@@ -7,6 +7,8 @@ import { fadeUp, viewport } from "../lib/motion";
 
 const rows = [
   { label: "Email me", value: siteConfig.email, href: `mailto:${siteConfig.email}` },
+  { label: "Phone", value: siteConfig.phoneDisplay, href: `tel:+20${siteConfig.phone.slice(1)}` },
+  { label: "WhatsApp", value: siteConfig.phoneDisplay, href: siteConfig.whatsapp },
   { label: "Location", value: siteConfig.location },
   { label: "LinkedIn", value: siteConfig.linkedinHandle, href: siteConfig.linkedin },
   { label: "GitHub", value: siteConfig.githubHandle, href: siteConfig.github },
