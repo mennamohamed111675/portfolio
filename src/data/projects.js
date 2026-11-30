@@ -54,7 +54,7 @@ const projects = [
       "Token auth + protected routes",
     ],
     tech: ["React", "Vite", "REST API"],
-    github: "#",
+    github: "https://github.com/mennamohamed111675/ecommerce-project",
     live: "https://ecommerce-project-ten-teal.vercel.app/",
     theme: "shop",
     featured: false,
